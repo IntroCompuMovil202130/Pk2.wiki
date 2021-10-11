@@ -1,1 +1,1 @@
-f
+https://github.com/IntroCompuMovil202130/Pk2/tree/main/Diagramas
