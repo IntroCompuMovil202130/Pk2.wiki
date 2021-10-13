@@ -1,5 +1,5 @@
 # Diagrama de casos de uso
-![](https://github.com/IntroCompuMovil202130/Pk2/blob/main/Diagramas/Casos_de_uso_PK2.jpg)
+![](https://github.com/IntroCompuMovil202130/Pk2/blob/main/Diagramas/CasosDeUso2.png)
 # Historias de usuario
 ![](https://github.com/IntroCompuMovil202130/Pk2/blob/main/Diagramas/diagrama%20_historias_de_usuario.png)
 # Diagrama de clases
